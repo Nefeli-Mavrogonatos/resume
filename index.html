@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Néféli Mavrogonatos – Salesforce Functional Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#111;--mute:#555;--line:#c9c9c9;--accent:#00a1e0;--accent-d:#00628c;--soft:#e5f6fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.7 "Open Sans",system-ui,sans-serif}
+a{color:inherit}
+.w{max-width:1040px;margin:0 auto;padding:0 28px}
+section{padding:64px 0 0}
+.eyebrow{display:none}
+h2{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:clamp(24px,3vw,30px);letter-spacing:.08em;line-height:1;margin:0 0 24px;padding-bottom:10px;border-bottom:2px solid var(--accent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+@page{size:A4;margin:12mm 9mm}
+@media print{
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav,.dl{display:none!important}
+body{background:#fff}
+section{padding-top:12px}
+.hero{padding-top:0!important}
+#experience{padding-top:24px}
+#certifications{padding-top:0!important;margin-top:14px!important}
+#education{margin-top:10px}
+.co>.who{min-width:0!important;width:188px}
+.co .who h3{font-size:20px!important}
+
+.break h3{font-size:20px!important}
+#certifications .certs .card{padding:14px 14px!important}
+.certs .card h3{margin-bottom:8px!important}
+h2{margin-bottom:12px;font-size:26px}
+.card,.er{break-inside:avoid}
+.co{display:flex!important;gap:18px!important;margin-bottom:8px}
+.co>.who{flex:0 0 188px;position:static!important}
+.co>.roles{flex:1;min-width:0;display:block}
+.roles .card{margin-bottom:12px}
+.card li{line-height:1.45!important}
+.card ul{gap:5px!important}
+.prof{line-height:1.65!important}
+.roles .card:last-child{margin-bottom:0}
+.roles{gap:14px}
+.break{grid-template-columns:188px 1fr!important;margin-bottom:12px;break-inside:avoid;padding:10px 22px}
+.certs{grid-template-columns:2.3fr 1fr!important;break-inside:avoid}
+.certs .tags>li{font-size:12.5px!important;padding:6px 10px!important}
+.certs ul.sub li{padding:5px 10px!important}
+.certs .tags>li.grp{padding:0!important}
+.two{grid-template-columns:1fr 1fr!important}
+.er{grid-template-columns:275px 1fr!important;gap:18px!important}
+.edu{gap:8px}.er{padding-bottom:8px}
+body{display:flex;flex-direction:column}
+.hero{order:0}#contact{order:1}#profile{order:2}#experience{order:3}#certifications{order:4}#education{order:5}
+.band{margin:14px 0 0!important;padding:0!important;background:#fff!important;color:#111!important;border:0!important;break-inside:avoid}
+.band .w{max-width:1040px;padding:0 28px!important}
+.band h2{display:none}
+.cgrid{display:block!important;background:#e5f6fc;border:0;border-left:3px solid #00a1e0;padding:10px 18px 9px}
+.ct{grid-template-columns:repeat(3,1fr)!important;gap:2px 24px;display:grid}
+.ct>div{grid-template-columns:1fr!important;gap:0;padding:3px 0;border:0!important}
+.ct dt{color:#00628c;opacity:1}
+.ct dd{font-size:15px}
+.ct dd a{color:#00628c}
+#contact,#education,#certifications{break-inside:avoid}
+.prof{font-size:18px!important}
+.card li,.break p,.er span:not(.ed),.ct dd,.certs .tags>li,.certs ul.sub li,.certs .n,.card h4,.er b{font-size:18px!important}
+.card .d,.er .ed,.ct dt{font-size:18px!important}
+.certs .tags>li{font-size:18px!important}
+.ct{display:grid!important;grid-template-columns:auto auto auto auto!important;justify-content:space-between;gap:8px 16px}
+.ct>div{width:auto!important}
+.ct dt{letter-spacing:.04em;text-transform:none!important;white-space:nowrap}
+.ct>div{display:block!important;padding:2px 0!important}
+.ct dt{margin:0 0 5px!important;line-height:1.3!important;color:#00628c!important}
+.ct dd{margin:0!important;line-height:1.4!important}
+.ct dd,.ct dd a{white-space:nowrap}
+.ct dd a{margin-right:8px}
+.ct dd.links{display:flex!important;flex-wrap:nowrap;white-space:nowrap;gap:10px!important;justify-content:flex-start}
+.ct dd.links a{margin:0!important}
+.ct a.pl{gap:5px!important}.ct a.pl svg,.ct a.pl img{height:16px!important}.ct{gap:8px 12px!important}
+
+}
+.card li{text-wrap:pretty}
+.mq{margin:30px 0 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mt{display:flex;width:max-content;gap:0;animation:mq 60s linear infinite}
+.mq:hover .mt{animation-play-state:paused}
+.bd{display:block;flex:none;margin-right:36px;transition:transform .25s ease}
+.bd img{display:block;height:76px;width:auto}
+.bd:hover{transform:translateY(-4px)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mt{animation:none}.mq{overflow-x:auto}}
+@media print{.mq{display:none!important}}
+
+.prof,.break p,.er div,.roles p{text-wrap:pretty}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:52px}
+nav .brand{font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;letter-spacing:.12em;text-decoration:none}
+nav ul{display:flex;gap:8px;list-style:none;margin:0;padding:0}
+nav ul{position:relative}
+nav li a{position:relative;z-index:1;display:block;padding:5px 16px;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.02em;color:var(--accent-d);transition:color .25s}
+nav li:has(>a[href^="#"]){background:var(--soft);transition:background .15s}
+nav li:has(>a[href^="#"]):hover{background:#cdeefa}
+nav li a.on{color:#fff}
+nav .pill{position:absolute;left:0;top:0;z-index:0;background:var(--accent-d);pointer-events:none;opacity:0;transition:transform .4s cubic-bezier(.4,0,.2,1),width .4s cubic-bezier(.4,0,.2,1),height .4s,opacity .2s}
+nav li{display:flex}
+nav .dlb{display:flex;align-items:center;gap:7px;font:500 14px "Open Sans",sans-serif;letter-spacing:.02em;padding:5px 14px;border:0;cursor:pointer;color:#fff;background:var(--accent-d);transition:background .15s}
+nav .dlb:hover{background:#00394f}
+nav li[hidden]{display:none}
+nav li a.ico{display:flex;align-items:center;justify-content:center;padding:5px 4px 5px 8px}
+nav li a.ico,nav li a.ico:hover{background:none}
+nav li a.ico:hover{color:var(--accent)}
+html{scroll-padding-top:72px}
+@media(max-width:760px){nav .brand{display:none}nav .w{height:auto;padding-top:8px;padding-bottom:8px}nav ul{width:100%;gap:4px;flex-wrap:wrap}nav li{flex:1 1 auto}nav li a{padding:8px 4px;text-align:center;font-size:12px;letter-spacing:0}nav li a.ico{padding:8px 10px}nav .dlb span{display:none}nav .dlb{padding:8px 10px}nav li:has(.ico){flex:0 0 auto}}
+</style>
+<nav><div class="w">
+<a class="brand" href="#top">NM</a>
+<ul>
+<span class="pill" aria-hidden="true"></span>
+<li><a href="#profile">Profile</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+<li class="dl" hidden><button type="button" id="dlbtn" class="dlb"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Download</span></button></li>
+<li><a class="ico" href="https://www.linkedin.com/in/nefelimavro/" aria-label="LinkedIn profile" title="LinkedIn profile"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+</ul>
+</div></nav>
+
+<style>
+.hero{padding:44px 0 0}
+.hero h1{white-space:nowrap;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:clamp(26px,6.4vw,44px);line-height:1;letter-spacing:.14em;margin:0}
+.hrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;margin-bottom:6px}
+.hero .role{font-size:15px;font-style:italic;letter-spacing:.12em;margin:0;color:var(--accent-d)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;white-space:nowrap;padding:8px 20px;font-weight:500;font-size:13.5px;letter-spacing:.04em;text-decoration:none;border:1px solid var(--accent);color:var(--accent-d);transition:background .15s,color .15s}
+.btn:hover,.btn.p{background:var(--accent-d);color:#fff}
+.btn.p:hover{background:#00394f;border-color:#00394f}
+section{padding-top:48px}
+</style>
+<header class="hero" id="top"><div class="w">
+<div class="hrow">
+<h1>NÉFÉLI MAVROGONATOS</h1>
+</div>
+<p class="role">Salesforce Functional Consultant</p>
+</div></header>
+
+<style>
+mark{background:none;color:var(--accent-d);font-weight:500}
+.prof{margin:0;font-size:16.5px;line-height:1.85;text-align:justify;max-width:none}
+</style>
+<section id="profile"><div class="w">
+<p class="eyebrow">About</p>
+<h2>Profile</h2>
+<p class="prof"><mark>Senior Salesforce Consultant</mark> with a multidisciplinary background spanning creative roles, project delivery and technology consulting. My Salesforce experience covers the <mark>non-profit, public sector and pharmaceutical</mark> industries, with projects delivered in <mark>Agile teams</mark>. At PwC, I take responsibility for <mark>EMEA Salesforce projects</mark>, from scope and budget through to go-live. I’m motivated by ownership, complex problems and bringing people together around a common goal. Curious, adaptable and quick to learn, I combine critical thinking with a creative approach. Right now, <mark>AI is my main focus</mark>: I’m upskilling in AI and exploring how it can improve project delivery and help clients solve problems.</p>
+</div></section>
+
+<style>
+.co{display:grid;grid-template-columns:230px 1fr;gap:32px;margin-bottom:36px}
+.co>.who{position:sticky;top:76px;align-self:start}
+.co .who h3{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:25px;letter-spacing:.06em;line-height:1.1;color:var(--accent)}
+.co .who .bar{display:none}
+.roles{border-left:2px solid var(--line);margin-left:6px;padding-left:28px;display:grid;gap:26px}
+.card{position:relative}
+.card::before{content:"";position:absolute;left:-39px;top:3px;width:20px;height:20px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%2300a1e0'/%3E%3C/svg%3E") center/12px 12px no-repeat}
+.card.up::before{left:-41px;top:-16px;width:24px;height:64px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='64' viewBox='0 0 24 64'%3E%3Crect x='9' y='0' width='6' height='64' fill='white'/%3E%3Cpolygon fill='%23c9c9c9' points='11,0 13,0 13,20.8 12,20 11,20.8'/%3E%3Cpolygon fill='%23c9c9c9' points='11,39.5 12,38.7 13,39.5 13,64 11,64'/%3E%3Cg transform='translate(4 24) scale(.667)'%3E%3Cpath fill='%2300a1e0' d='M12 1.5 23 10v4.6L12 6.2 1 14.6V10zM12 12.2 23 19.6V22L12 14.6 1 22v-2.4z'/%3E%3C/g%3E%3C/svg%3E") center/24px 64px no-repeat}
+.card.cur.up::before{left:-43px;top:-2px}
+.card h4{margin:0;font-size:17px;font-weight:700}
+.card .d{display:inline-block;margin:4px 0 12px;font-size:13px;font-weight:500;color:var(--accent-d);background:var(--soft);padding:2px 10px}
+.card ul{margin:0;padding-left:20px;list-style:disc;display:grid;gap:8px}
+.card li{padding:0;font-size:14.5px;font-style:italic;color:#333}
+.roles .card{padding-right:24px}
+.roles .card li{font-size:16.25px}
+.break p{font-size:16.25px}
+.card li b{font-weight:700;color:#00628c}
+.card li::marker{color:var(--accent-d)}
+.card.cur{background:#f7fbfd;border-left:2px solid #9ad4ee;padding:18px 24px;margin-left:0}
+.card.cur::before{left:-41px;top:20px}
+.card.cur .d{background:var(--accent-d);color:#fff}
+.break{margin:0 0 36px;padding:20px 26px;background:var(--soft);color:#111;display:grid;grid-template-columns:230px 1fr;gap:32px;align-items:center}
+.break h3{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:24px;letter-spacing:.06em;color:var(--accent-d);line-height:1.1}
+.break p{margin:0;font-size:14.5px;color:#111}
+.break b{color:var(--accent-d)}
+@media(max-width:820px){.co{grid-template-columns:1fr;gap:14px}.co>.who{position:static}.break{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="experience"><div class="w">
+<p class="eyebrow">Career</p>
+<h2>Work Experience</h2>
+
+<div class="co">
+<div class="who"><h3>PwC - PRICEWATERHOUSECOOPERS (BELGIUM)</h3><div class="bar"></div></div>
+<div class="roles">
+<article class="card cur">
+<h4>Senior Salesforce Consultant</h4>
+<span class="d">July 2025 - Present</span>
+<ul>
+<li><b>Lead teams</b> across EMEA Salesforce implementations, coordinating cross-functional and offshore teams from design through go-live.</li>
+<li><b>Own projects end-to-end,</b> managing scope, timeline, budget, risks and dependencies across multiple countries, including several Salesforce integrations.</li>
+<li><b>Shape functional solutions,</b> challenging requirements and translating them into designs, backlogs and acceptance criteria.</li>
+<li><b>Cultivate trusted client relationships,</b> facilitating workshops and acting as a key point of contact throughout delivery.</li>
+<li><b>Expand client scope</b> beyond project delivery, identifying opportunities and leading Salesforce demos, proposals and scope expansion.</li>
+<li><b>Foster team learning and collaboration</b> by running knowledge-sharing sessions, certification study groups and internal activities.</li>
+</ul>
+</article>
+<article class="card up">
+<h4>Salesforce Consultant</h4>
+<span class="d">September 2024 - July 2025</span>
+<ul>
+<li><b>Translate business needs</b> into user stories and Salesforce solutions, guiding functional decisions and configuring Public Sector Solutions and Experience Cloud.</li>
+<li><b>Build strong day-to-day client relationships,</b> acting as the main functional contact, facilitating discussions and demonstrating solutions.</li>
+<li><b>Drive solution adoption and user readiness,</b> coordinating UAT, supporting users through testing and delivering hands-on training.</li>
+</ul>
+</article>
+</div>
+</div>
+
+<div class="co" id="sfg">
+<div class="who"><h3>STUDENTS FOR GOOD</h3><div class="bar"></div></div>
+<div class="roles">
+<article class="card">
+<h4>Salesforce Administrator &amp; Consultant</h4>
+<span class="d">April 2024 - September 2024</span>
+<ul>
+<li><b>Configured Salesforce solutions</b> as one of two team members, translating user needs into flows, data models, access permissions and user-friendly layouts.</li>
+<li><b>Gathered and refined requirements</b> with key users, demonstrating solutions and adapting configuration based on their feedback.</li>
+<li><b>Managed data migration</b> from Sales Cloud to Nonprofit Cloud, covering cleansing, import and validation.</li>
+<li><b>Set up Marketing Cloud Account Engagement</b> for segmentation and email journeys.</li>
+</ul>
+</article>
+</div>
+</div>
+
+<div class="break">
+<h3>Career Transition &amp; Upskilling</h3>
+<p>Completed a <b>four-month intensive Salesforce training</b> program before moving into consulting, following six months of travel and online certifications across multiple areas.</p>
+</div>
+
+<div class="co">
+<div class="who"><h3>SERVICEPLAN (Benelux)</h3><div class="bar"></div></div>
+<div class="roles">
+<article class="card">
+<h4>Process &amp; Quality Manager</h4>
+<span class="d">October 2021 - April 2023</span>
+<ul>
+<li><b>Led a team of 10,</b> handling day-to-day challenges, resolving conflicts and finding solutions to keep delivery on track.</li>
+<li><b>Introduced workflows, standards and quality controls</b> to resolve recurring delivery issues and improve consistency.</li>
+<li><b>Recruited, onboarded and trained junior team members</b> through a structured onboarding process I designed.</li>
+</ul>
+</article>
+<article class="card up">
+<h4>Project Manager &amp; Graphic Designer</h4>
+<span class="d">December 2020 - October 2021</span>
+<ul>
+<li><b>Built strong client relationships</b> as sole day-to-day contact for Lancôme Benelux, interpreting briefs and managing feedback and expectations.</li>
+<li><b>Ran high-volume delivery</b> of concurrent projects, from brief to final delivery.</li>
+<li><b>Led collaboration with specialists,</b> briefing and reviewing their work across projects.</li>
+</ul>
+</article>
+<article class="card up">
+<h4>Graphic Designer</h4>
+<span class="d">December 2019 - December 2020</span>
+<ul>
+<li><b>Delivered digital and print assets</b> for 20+ L’Oréal brands, adapting to each brand’s identity and requirements.</li>
+</ul>
+</article>
+</div>
+</div>
+</div></section>
+
+<style>
+.certs{display:grid;grid-template-columns:2.3fr 1fr;gap:24px;align-items:stretch}
+@media(max-width:760px){.certs{grid-template-columns:1fr}}
+.certs .card{border:1px solid var(--line);padding:22px 18px}
+.certs .card::before{display:none}
+.certs .card h3{margin:0 0 14px;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.1em;color:var(--accent)}
+.certs .n{color:var(--mute);font-family:"Open Sans",sans-serif;font-size:16px;letter-spacing:0;position:relative;top:-2px;margin-left:2px}
+.certs ul.tags{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,auto);grid-auto-flow:column;align-items:start;gap:7px 10px;list-style:none;margin:0;padding:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+.certs ul.tags.col{margin-top:0!important;display:flex;flex-direction:column;align-items:stretch;gap:7px}
+@media(max-width:520px){.two{grid-template-columns:1fr}.certs .tags>li{font-size:12.5px;padding:8px 10px}}
+.certs ul.tags.one{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
+@media(max-width:520px){.certs ul.tags{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}
+.certs ul.tags+ul.tags{margin-top:7px}
+.certs ul.tags[hidden]{display:none}
+.certs .tags>li{white-space:nowrap;list-style:none;font-size:13.5px;font-style:normal;font-weight:500;padding:8px 14px;background:var(--soft);color:#00628c;border-left:3px solid var(--accent)}
+.certs .tags>li::marker{content:""}
+.certs .grp{background:none!important;padding:0!important;border-left:0!important;display:flex;flex-direction:column;align-items:stretch;gap:7px}
+.certs .grp .t{display:block;padding:8px 14px;background:var(--soft);color:#00628c;border-left:3px solid var(--accent)}
+.certs ul.sub{list-style:none;margin:0 0 0 18px;padding:0;display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.certs ul.sub li{list-style:none;font-size:13.5px;font-style:normal;font-weight:500;padding:7px 13px;line-height:1.7;background:#fff;color:#00628c;border:1px solid var(--accent)}
+.certs ul.sub li::marker{content:""}
+.certs .card:last-child .tags>li{background:#f2f2f2;color:#333;border-left-color:#999}
+.tog{margin-top:10px;font:500 13.5px "Open Sans",sans-serif;color:var(--accent-d);background:none;border:0;padding:4px 0;cursor:pointer}
+.tog:hover{text-decoration:underline}
+.edu{display:grid;gap:14px}
+.er{display:grid;grid-template-columns:230px 1fr;gap:32px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.er:last-child{border-bottom:0}
+.er .ed{font-size:13px;font-weight:500;color:var(--accent-d)}
+.er b{display:block;font-size:16px}
+.er span:not(.ed){font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.er{grid-template-columns:1fr;gap:2px}}
+#education .card::before{display:none}
+</style>
+<section id="certifications"><div class="w">
+<h2>Certifications</h2>
+
+<div class="certs">
+<div class="card">
+<h3>Salesforce <span class="n">(x11)</span></h3>
+<div class="two">
+<ul class="tags col">
+<li>Platform Administrator</li>
+<li>Business Analyst</li>
+<li>Revenue Cloud</li>
+<li>Public Sector Solutions</li>
+<li>Nonprofit Cloud</li>
+<li>Life Sciences Cloud</li>
+<li>Experience Cloud</li>
+</ul>
+<ul class="tags col">
+<li>Marketing Cloud Engagement Administrator</li>
+<li>Marketing Cloud Engagement Specialist</li>
+<li>Data 360</li>
+<li class="grp"><span class="t">Agentforce Specialist</span>
+<ul class="sub">
+<li>Legend status</li>
+<li>FDE Ready Practitioner</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div class="card">
+<h3>Others</h3>
+<ul class="tags one">
+<li>Claude Certified Associate</li>
+<li>PRINCE2</li>
+<li>Scrum Master Accreditation</li>
+<li>Product Owner Accreditation</li>
+<li>Google Project Management</li>
+<li>Google Data Analytics</li>
+</ul>
+</div>
+</div>
+<div class="mq" role="group" aria-label="Certification badges"><div class="mt">
+<span class="bd"><img src="badges/platform-administrator.webp" alt="Platform Administrator" title="Platform Administrator" width="88" height="86"></span>
+<span class="bd"><img src="badges/business-analyst.webp" alt="Business Analyst" title="Business Analyst" width="88" height="86"></span>
+<span class="bd"><img src="badges/revenue-management.webp" alt="Revenue Management Consultant" title="Revenue Management Consultant" width="88" height="86"></span>
+<span class="bd"><img src="badges/public-sector.webp" alt="Public Sector Solutions Consultant" title="Public Sector Solutions Consultant" width="88" height="86"></span>
+<span class="bd"><img src="badges/agentforce-nonprofit.webp" alt="Agentforce Nonprofit Consultant" title="Agentforce Nonprofit Consultant" width="88" height="86"></span>
+<span class="bd"><img src="badges/agentforce-life-sciences.webp" alt="Agentforce Life Sciences Consultant" title="Agentforce Life Sciences Consultant" width="88" height="86"></span>
+<span class="bd"><img src="badges/experience-cloud.webp" alt="Experience Cloud Consultant" title="Experience Cloud Consultant" width="88" height="86"></span>
+<span class="bd"><img src="badges/marketing-cloud-administrator.webp" alt="Marketing Cloud Engagement Administrator" title="Marketing Cloud Engagement Administrator" width="88" height="86"></span>
+<span class="bd"><img src="badges/marketing-cloud-specialist.webp" alt="Marketing Cloud Engagement Specialist" title="Marketing Cloud Engagement Specialist" width="88" height="86"></span>
+<span class="bd"><img src="badges/data-360.webp" alt="Data 360 Consultant" title="Data 360 Consultant" width="88" height="86"></span>
+<span class="bd"><img src="badges/agentforce-specialist.webp" alt="Agentforce Specialist" title="Agentforce Specialist" width="88" height="86"></span>
+<span class="bd"><img src="badges/claude-associate.webp" alt="Claude Certified Associate" title="Claude Certified Associate" height="76"></span>
+<span class="bd"><img src="badges/prince2.webp" alt="PRINCE2 Foundation" title="PRINCE2 Foundation" height="76"></span>
+<span class="bd"><img src="badges/scrum-master.webp" alt="Scrum Master Accreditation" title="Scrum Master Accreditation" height="76"></span>
+<span class="bd"><img src="badges/product-owner.webp" alt="Product Owner Accreditation" title="Product Owner Accreditation" height="76"></span>
+<span class="bd"><img src="badges/google-project-management.webp" alt="Google Project Management" title="Google Project Management" height="76"></span>
+<span class="bd"><img src="badges/google-data-analytics.webp" alt="Google Data Analytics" title="Google Data Analytics" height="76"></span>
+</div></div>
+</div></section>
+
+<section id="education"><div class="w">
+<h2>Education</h2>
+<div class="edu">
+<div class="er"><span class="ed">October 2023 - February 2024</span><div><b>Salesforce Marketing Cloud Training</b><span>MolenGeek, Brussels BE</span></div></div>
+<div class="er"><span class="ed">June 2019</span><div><b>Bachelor’s Degree in Communication &amp; Design</b><span>College of Advertising &amp; Design, Brussels BE</span></div></div>
+</div>
+</div></section>
+
+<style>
+.band{background:var(--accent);color:#fff;margin-top:64px;padding:48px 0 52px}
+.cgrid{display:grid;grid-template-columns:230px 1fr;gap:32px;align-items:start}
+.band h2{color:#fff;border-bottom:0;padding:0;margin:0}
+.ct{margin:0;display:grid}
+.ct>div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.35);align-items:baseline}
+.ct>div:last-child{border-bottom:1px solid rgba(255,255,255,.35)}
+.ct dt{font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;opacity:.95}
+.ct dd{margin:0;font-size:16px;overflow-wrap:anywhere}
+.ct dd a{text-decoration:underline;white-space:nowrap}
+.ct a.pl{display:inline-flex;align-items:center;gap:8px;text-decoration:none}.ct a.pl span{text-decoration:underline}.ct a.pl svg,.ct a.pl img{flex:none;width:auto;height:20px}
+.ct .links{display:flex;flex-wrap:wrap;gap:4px 28px}
+footer{display:none}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr;gap:18px}.ct>div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="contact" class="band"><div class="w">
+<div class="cgrid">
+<h2>Contact</h2>
+<dl class="ct">
+<div><dt>Email</dt><dd>nefmavro@gmail.com</dd></div>
+<div><dt>Phone</dt><dd>+32 472 273 324</dd></div>
+<div><dt>Languages</dt><dd>English (<i>Fluent</i>), French (<i>Native</i>)</dd></div>
+<div><dt>Profiles</dt><dd class="links"><a class="pl" href="https://www.linkedin.com/in/nefelimavro/"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>Linkedin profile</span></a><a class="pl" href="https://www.salesforce.com/trailblazer/nefelimavrogonatos"><img src="badges/trailhead.webp" alt="" width="20" height="20"><span>Trailblazer profile</span></a></dd></div>
+</dl>
+</div>
+</div></section>
+<footer></footer>
+
+<style>
+.roles{position:relative}
+.roles.draw::after{content:"";position:absolute;left:-16px;width:44px;top:var(--p,0px);bottom:0;background:#fff;z-index:3;pointer-events:none}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.rv.vis{opacity:1;transform:none}
+.certs .tags>li:not(.grp),.certs .grp .t{transition:box-shadow .25s ease,background .25s ease}
+.certs .tags>li:not(.grp):hover,.certs .grp .t:hover{box-shadow:inset 3px 0 0 var(--accent);background:#d6f0fb}
+.certs .card:last-child .tags>li:hover{box-shadow:inset 3px 0 0 #999;background:#e8e8e8}
+@media print{.rv{opacity:1!important;transform:none!important}.roles.draw::after{display:none!important}nav .pill{display:none}}
+</style>
+<script>
+(function(){try{history.scrollRestoration='manual'}catch(e){}if(location.hash)history.replaceState(null,'',location.pathname+location.search);scrollTo(0,0);addEventListener('pageshow',function(){scrollTo(0,0)})})();
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav li a[href^="#"]'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function spy(){
+    var y=window.scrollY+120,cur=-1;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+})();
+(function(){
+  var li=document.querySelector('nav .dl'),btn=document.getElementById('dlbtn');
+  if(!li||!btn)return;
+  li.removeAttribute('hidden');
+  var lab=btn.querySelector('span'),orig=lab.textContent;
+  function note(t){lab.textContent=t;setTimeout(function(){lab.textContent=orig},2500)}
+  btn.addEventListener('click',function(){
+    fetch('resume.pdf').then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(bl){
+      var u=URL.createObjectURL(bl),a=document.createElement('a');
+      a.href=u;a.download='Nefeli Mavrogonatos - Resume.pdf';document.body.appendChild(a);a.click();a.remove();
+      setTimeout(function(){URL.revokeObjectURL(u)},4000);
+    }).catch(function(){note('Try again')});
+  });
+})();
+(function(){
+  var t=document.querySelector('.mt');if(!t)return;
+  var n=[].slice.call(t.children);
+  n.forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.querySelector('img').alt='';t.appendChild(k)});
+})();
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  /* sliding nav pill */
+  var ul=document.querySelector('nav ul'),pill=document.querySelector('nav .pill');
+  function movePill(snap){
+    var a=document.querySelector('nav li a.on');
+    if(!a||!pill){if(pill)pill.style.opacity=0;return}
+    var li=a.parentNode;
+    if(snap){pill.style.transition='none'}
+    pill.style.width=li.offsetWidth+'px';pill.style.height=li.offsetHeight+'px';
+    pill.style.transform='translate('+li.offsetLeft+'px,'+li.offsetTop+'px)';pill.style.opacity=1;
+    if(snap){pill.offsetWidth;pill.style.transition=''}
+  }
+  var mo=new MutationObserver(function(){movePill(false)});
+  [].forEach.call(document.querySelectorAll('nav li a[href^="#"]'),function(a){mo.observe(a,{attributes:true,attributeFilter:['class']})});
+  addEventListener('resize',function(){movePill(true)});
+  addEventListener('load',function(){movePill(true)});
+  movePill(true);
+  if(rm)return;
+  /* fade-up on scroll */
+  var t=[].slice.call(document.querySelectorAll('section h2,.prof,.break,.roles .card,.certs>.card,.mq,.er'));
+  if('IntersectionObserver' in window){
+    var cnt=new Map();
+    t.forEach(function(e){var p=e.parentNode,n=cnt.get(p)||0;cnt.set(p,n+1);e.style.setProperty('--d',(n%4)*90+'ms');e.classList.add('rv')});
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){var e=x.target;e.classList.add('vis');io.unobserve(e);setTimeout(function(){e.classList.remove('rv','vis');e.style.removeProperty('--d')},1400)}})},{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+    t.forEach(function(e){io.observe(e)});
+  }
+  /* timeline draws itself */
+  var rs=[].slice.call(document.querySelectorAll('.roles')),tick=false;
+  rs.forEach(function(r){r.classList.add('draw')});
+  function draw(){
+    tick=false;
+    var end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+    rs.forEach(function(r){var b=r.getBoundingClientRect(),p=end?b.height:Math.max(0,Math.min(b.height,innerHeight*.75-b.top));r.style.setProperty('--p',p+'px')});
+  }
+  function req(){if(!tick){tick=true;requestAnimationFrame(draw)}}
+  addEventListener('scroll',req,{passive:true});addEventListener('resize',req);draw();
+})();
+</script>
+</body>
+</html>
