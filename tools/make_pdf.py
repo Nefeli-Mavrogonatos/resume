@@ -7,7 +7,7 @@ import sys, pathlib, tempfile, shutil
 from playwright.sync_api import sync_playwright
 
 root = pathlib.Path(__file__).resolve().parent.parent
-scale = float(sys.argv[1]) if len(sys.argv) > 1 else 0.62
+scale = float(sys.argv[1]) if len(sys.argv) > 1 else 0.60
 
 tmp = pathlib.Path(tempfile.mkdtemp())
 shutil.copytree(root / "badges", tmp / "badges")
