@@ -429,7 +429,7 @@ footer{display:none}
 .certs .tags>li:not(.grp),.certs .grp .t{transition:box-shadow .25s ease,background .25s ease}
 .certs .tags>li:not(.grp):hover,.certs .grp .t:hover{box-shadow:inset 3px 0 0 var(--accent);background:#d6f0fb}
 .certs .card:last-child .tags>li:hover{box-shadow:inset 3px 0 0 #999;background:#e8e8e8}
-@media print{.ct>.vsc{display:none!important}.vs.vs2{display:block!important}.vs.vs2 .vl{display:inline!important;margin:0 18px 0 0!important;font-family:'Bebas Neue',sans-serif!important;font-size:21px!important;font-weight:400!important;letter-spacing:.06em!important}.vs.vs2 i{margin:0 10px!important}.rv{opacity:1!important;transform:none!important}.roles.draw::after{display:none!important}nav .pill{display:none}}
+@media print{.break{grid-template-columns:150px 1fr!important}.break p{text-wrap:balance}.vs.vs2{border-left-color:#8a8a8a!important;background:#f1f1f1!important}.vs.vs2 .vl{color:#000!important}.ct>.vsc{display:none!important}.vs.vs2{display:block!important}.vs.vs2 .vl{display:inline!important;margin:0 18px 0 0!important;font-family:'Bebas Neue',sans-serif!important;font-size:21px!important;font-weight:400!important;letter-spacing:.06em!important}.vs.vs2 i{margin:0 10px!important}.rv{opacity:1!important;transform:none!important}.roles.draw::after{display:none!important}nav .pill{display:none}}
 </style>
 <script>
 (function(){try{history.scrollRestoration='manual'}catch(e){}if(location.hash)history.replaceState(null,'',location.pathname+location.search);scrollTo(0,0);addEventListener('pageshow',function(){scrollTo(0,0)})})();
@@ -451,7 +451,7 @@ footer{display:none}
   var lab=btn.querySelector('span'),orig=lab.textContent;
   function note(t){lab.textContent=t;setTimeout(function(){lab.textContent=orig},2500)}
   btn.addEventListener('click',function(){
-    fetch('resume.pdf').then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(bl){
+    fetch('resume.pdf?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(bl){
       var u=URL.createObjectURL(bl),a=document.createElement('a');
       a.href=u;a.download='Nefeli Mavrogonatos - Resume.pdf';document.body.appendChild(a);a.click();a.remove();
       setTimeout(function(){URL.revokeObjectURL(u)},4000);
