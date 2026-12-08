@@ -1,13 +1,13 @@
 """Regenerate resume.pdf from index.html (uses the page's own @media print styles).
 
-Usage:  python3 tools/make_pdf.py [scale]      (default scale 0.64, keeps it to 2 A4 pages)
+Usage:  python3 tools/make_pdf.py [scale]      (default scale 0.63, keeps it to 2 A4 pages)
 Needs:  pip install playwright && playwright install chromium   (and internet access for Google Fonts)
 """
 import sys, pathlib, tempfile, shutil
 from playwright.sync_api import sync_playwright
 
 root = pathlib.Path(__file__).resolve().parent.parent
-scale = float(sys.argv[1]) if len(sys.argv) > 1 else 0.64
+scale = float(sys.argv[1]) if len(sys.argv) > 1 else 0.63
 
 # The PDF uses a dark-blue Trailhead icon (the web version is white, for the blue contact band).
 tmp = pathlib.Path(tempfile.mkdtemp())
