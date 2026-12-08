@@ -1,6 +1,6 @@
 """Regenerate resume.pdf from index.html (uses the page's own @media print styles).
 
-Usage:  python3 tools/make_pdf.py [scale]      (default scale 0.62, keeps it to 2 A4 pages)
+Usage:  python3 tools/make_pdf.py [scale]      (default scale 0.60, keeps it to 2 A4 pages)
 Needs:  pip install playwright && playwright install chromium   (and internet access for Google Fonts)
 """
 import sys, pathlib, tempfile, shutil
