@@ -9,10 +9,9 @@ from playwright.sync_api import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent
 scale = float(sys.argv[1]) if len(sys.argv) > 1 else 0.62
 
-# The PDF uses a dark-blue Trailhead icon (the web version is white, for the blue contact band).
 tmp = pathlib.Path(tempfile.mkdtemp())
 shutil.copytree(root / "badges", tmp / "badges")
-html = (root / "index.html").read_text().replace("badges/trailhead.webp", "badges/trailhead-dark.webp")
+html = (root / "index.html").read_text()
 (tmp / "index.html").write_text(html)
 
 footer = ('<div style="width:100%;font-size:9px;font-family:Open Sans,Helvetica,Arial,sans-serif;'

@@ -10,7 +10,7 @@ Personal resume website, hosted with GitHub Pages.
 | --- | --- |
 | `index.html` | The whole site: one self-contained page (HTML, CSS and a little JavaScript). |
 | `resume.pdf` | A4 version (2 pages), served by the **Download** button on the site. |
-| `badges/` | Certification badges (scrolling strip) and the Trailhead icon (`trailhead.webp` for the site, `trailhead-dark.webp` for the PDF). |
+| `badges/` | Certification badges (scrolling strip). |
 | `favicon.*`, `apple-touch-icon.png` | Site icons. |
 | `tools/make_pdf.py` | Regenerates `resume.pdf` from `index.html`. |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are. |
