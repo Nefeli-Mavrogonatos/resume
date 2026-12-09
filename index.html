@@ -184,6 +184,11 @@ mark{background:none;color:var(--accent-d);font-weight:700}
 .card.up::before{left:-41px;top:-16px;width:24px;height:64px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='64' viewBox='0 0 24 64'%3E%3Crect x='9' y='0' width='6' height='64' fill='white'/%3E%3Cpolygon fill='%23c9c9c9' points='11,0 13,0 13,20.8 12,20 11,20.8'/%3E%3Cpolygon fill='%23c9c9c9' points='11,39.5 12,38.7 13,39.5 13,64 11,64'/%3E%3Cg transform='translate(4 24) scale(.667)'%3E%3Cpath fill='%2300a1e0' d='M12 1.5 23 10v4.6L12 6.2 1 14.6V10zM12 12.2 23 19.6V22L12 14.6 1 22v-2.4z'/%3E%3C/g%3E%3C/svg%3E") center/24px 64px no-repeat}
 .card.cur.up::before{left:-43px;top:-2px}
 .card h4{margin:0;font-size:17px;font-weight:700}
+.card h4{transform-origin:left center}
+.card h4.pop{animation:pop .7s cubic-bezier(.3,.7,.4,1)}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.1)}100%{transform:scale(1)}}
+@media print{.card h4.pop{animation:none}}
+
 .card .d{display:inline-block;margin:4px 0 12px;font-size:13px;font-weight:500;color:var(--accent-d);background:var(--soft);padding:2px 10px}
 .card ul{margin:0;padding-left:20px;list-style:disc;display:grid;gap:8px}
 .card li{padding:0;font-size:14.5px;font-style:italic;color:#333}
@@ -501,6 +506,14 @@ footer{display:none}
   }
   function req(){if(!tick){tick=true;requestAnimationFrame(draw)}}
   addEventListener('scroll',req,{passive:true});addEventListener('resize',req);draw();
+})();
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){var h=e.target;h.classList.remove('pop');void h.offsetWidth;h.classList.add('pop');}
+    else e.target.classList.remove('pop');
+  })},{threshold:1,rootMargin:'-18% 0px -30% 0px'});
+  document.querySelectorAll('.roles .card h4').forEach(function(h){io.observe(h)});
 })();
 </script>
 </body>
