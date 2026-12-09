@@ -185,8 +185,8 @@ mark{background:none;color:var(--accent-d);font-weight:700}
 .card.cur.up::before{left:-43px;top:-2px}
 .card h4{margin:0;font-size:17px;font-weight:700}
 .card h4{transform-origin:left center}
-.card h4.pop{animation:pop .7s cubic-bezier(.3,.7,.4,1)}
-@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.1)}100%{transform:scale(1)}}
+.card h4.pop{animation:pop 1.2s ease-in-out 1}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.03)}100%{transform:scale(1)}}
 @media print{.card h4.pop{animation:none}}
 
 .card .d{display:inline-block;margin:4px 0 12px;font-size:13px;font-weight:500;color:var(--accent-d);background:var(--soft);padding:2px 10px}
@@ -510,9 +510,8 @@ footer{display:none}
 (function(){
   if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(e.isIntersecting){var h=e.target;h.classList.remove('pop');void h.offsetWidth;h.classList.add('pop');}
-    else e.target.classList.remove('pop');
-  })},{threshold:1,rootMargin:'-18% 0px -30% 0px'});
+    if(e.isIntersecting){e.target.classList.add('pop');io.unobserve(e.target);}
+  })},{threshold:.6,rootMargin:'-15% 0px -25% 0px'});
   document.querySelectorAll('.roles .card h4').forEach(function(h){io.observe(h)});
 })();
 </script>
