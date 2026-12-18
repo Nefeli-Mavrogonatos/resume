@@ -52,11 +52,11 @@ h2{margin-bottom:12px;font-size:26px}
 .roles .card:last-child{margin-bottom:0}
 .roles{gap:14px}
 .break{grid-template-columns:188px 1fr!important;margin-bottom:12px;break-inside:avoid;padding:10px 22px}
-.certs{grid-template-columns:2.3fr 1fr!important;break-inside:avoid}
+.certs{grid-template-columns:minmax(0,1fr) auto!important;break-inside:avoid}
 .certs .tags>li{font-size:12.5px!important;padding:6px 10px!important}
 .certs ul.sub li{padding:5px 10px!important}
 .certs .tags>li.grp{padding:0!important}
-.two{grid-template-columns:1fr 1fr!important}
+.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
 .er{grid-template-columns:275px 1fr!important;gap:18px!important}
 .edu{gap:8px}.er{padding-bottom:8px}
 body{display:flex;flex-direction:column}
@@ -292,20 +292,21 @@ mark{background:none;color:var(--accent-d);font-weight:700}
 </div></section>
 
 <style>
-.certs{display:grid;grid-template-columns:2.3fr 1fr;gap:24px;align-items:stretch}
+.certs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:stretch}
 @media(max-width:760px){.certs{grid-template-columns:1fr}}
 .certs .card{border:1px solid var(--line);padding:22px 18px}
 .certs .card::before{display:none}
 .certs .card h3{margin:0 0 14px;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.1em;color:var(--accent)}
 .certs .n{color:var(--mute);font-family:"Open Sans",sans-serif;font-size:16px;letter-spacing:0;position:relative;top:-2px;margin-left:2px}
 .certs ul.tags{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,auto);grid-auto-flow:column;align-items:start;gap:7px 10px;list-style:none;margin:0;padding:0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:start}
 .certs ul.tags.col{margin-top:0!important;display:flex;flex-direction:column;align-items:stretch;gap:7px}
 @media(max-width:520px){.two{grid-template-columns:1fr}.certs .tags>li{font-size:12.5px;padding:8px 10px}}
 .certs ul.tags.one{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
 @media(max-width:520px){.certs ul.tags{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}
 .certs ul.tags+ul.tags{margin-top:7px}
 .certs ul.tags[hidden]{display:none}
+.certs .two .tags>li{white-space:normal}
 .certs .tags>li{white-space:nowrap;list-style:none;font-size:13.5px;font-style:normal;font-weight:500;padding:8px 14px;background:var(--soft);color:#00628c;border-left:3px solid var(--accent)}
 .certs .tags>li::marker{content:""}
 .certs .grp{background:none!important;padding:0!important;border-left:0!important;display:flex;flex-direction:column;align-items:stretch;gap:7px}
@@ -335,17 +336,17 @@ mark{background:none;color:var(--accent-d);font-weight:700}
 <ul class="tags col">
 <li>Platform Administrator</li>
 <li>Business Analyst</li>
-<li>Sales Cloud</li>
-<li>Revenue Cloud</li>
-<li>Public Sector Solutions</li>
-<li>Nonprofit Cloud</li>
-<li>Life Sciences Cloud</li>
-<li>Experience Cloud</li>
+<li>Sales Cloud Consultant</li>
+<li>Revenue Cloud Consultant</li>
+<li>Public Sector Solutions Cloud Consultant</li>
+<li>Nonprofit Cloud Consultant</li>
+<li>Life Sciences Cloud Consultant</li>
 </ul>
 <ul class="tags col">
+<li>Experience Cloud Consultant</li>
 <li>Marketing Cloud Engagement Administrator</li>
 <li>Marketing Cloud Engagement Specialist</li>
-<li>Data 360</li>
+<li>Data 360 Consultant</li>
 <li class="grp"><span class="t">Agentforce Specialist</span>
 <ul class="sub">
 <li>Legend status</li>
