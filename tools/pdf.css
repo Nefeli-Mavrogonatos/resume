@@ -42,7 +42,7 @@ h1 { font-size: 18.5pt; letter-spacing: .09em; line-height: 1.05 }
 /* Main column */
 main { padding: 11.5mm 7mm 0 5mm }
 main section + section { margin-top: 11mm }
-.prof { font-size: 7.9pt; line-height: 1.65 }
+.prof { font-size: 7.9pt; line-height: 1.65; text-align: justify }
 .nb { white-space: nowrap }
 
 /* Timeline: a dot per company, an arrow per earlier role, the line stops between jobs */

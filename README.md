@@ -21,6 +21,7 @@ Personal resume website, hosted with GitHub Pages.
 - Fonts: Bebas Neue (headings) and Open Sans (body), loaded from Google Fonts.
 - Palette: Salesforce blue, white background. The Claude certification uses the orange of its badge (`#d87756`).
 - The PDF has its own one-page layout (`tools/pdf.css`) but takes all its text from `index.html`, so the web page and the PDF always say the same thing.
+- No line ends on a single letter: write `I&nbsp;am`, `a&nbsp;project` in `index.html`.
 - Dates use three-letter months (e.g. `Sep 2024 - Jul 2025`).
 
 ## Updating the resume
