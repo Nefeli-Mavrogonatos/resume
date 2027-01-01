@@ -1,0 +1,69 @@
+/* Layout of resume.pdf (one A4 page). Used only by tools/make_pdf.py, never by the website. */
+@page { size: A4; margin: 0 }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact }
+:root { --dark: #00628c; --bright: #00a1e0; --light: #cdeefa; --pale: #e5f6fc; --claude: #d87756 }
+
+body { margin: 0; font: 400 7.5pt/1.38 "Open Sans", sans-serif; color: #111 }
+h1, h2, h3 { font-family: "Bebas Neue"; font-weight: 400; margin: 0; line-height: 1 }
+h2 { font-size: 12.5pt; letter-spacing: .08em; border-bottom: 1px solid var(--bright); padding-bottom: 1mm; margin-bottom: 2.4mm }
+h3 { font-size: 10.5pt; letter-spacing: .05em; color: var(--bright) }
+h4, p, dl, dd, ul { margin: 0; padding: 0 }
+ul { list-style: none }
+a, mark { color: var(--dark) }
+mark { background: none; font-weight: 700 }
+
+#page { width: 210mm; height: 297mm; overflow: hidden; display: grid; grid-template-columns: 58mm 1fr; background: linear-gradient(90deg, var(--pale) 58mm, #fff 58mm) }
+
+/* Left column */
+aside { padding: 11.5mm 3.5mm 0 7mm }
+aside section { margin-top: 6.2mm }
+h1 { font-size: 18.5pt; letter-spacing: .09em; line-height: 1.05 }
+.role { font-size: 10.5pt; font-style: italic; letter-spacing: .04em; line-height: 1.42; margin-top: 1.8mm; color: var(--dark) }
+.role span { display: block }
+.vs { display: inline-block; margin: 2.5mm 0; padding: .5mm 1.4mm; border: 1px solid var(--light); background: #fff; color: var(--dark); font-size: 6.5pt; white-space: nowrap }
+.ov { padding: .6mm 2.5mm; background: var(--dark); color: #fff; font-size: 8pt; text-decoration: none; white-space: nowrap }
+.ct > div { margin-bottom: 1.24mm }
+.er { margin-bottom: 2.48mm }
+.er:last-child { margin-bottom: 0 }
+.er b { display: block }
+.er .ed { color: var(--dark); font-weight: 500 }
+.er div span { color: #555; white-space: nowrap }
+.certs > div + div { margin-top: 3.22mm }
+.certs h3 { margin-bottom: 1.4mm }
+.certs .n { font: 400 8pt "Open Sans"; color: #555 }
+.certs li { border-left: 2px solid var(--bright); padding-left: 2mm; margin-bottom: 1.12mm }
+.certs li.sub { margin-left: 3mm; color: var(--dark) }
+.certs > div + div li { border-color: #999 }
+.certs > div + div li.claude { border-color: var(--claude) }
+.visa { text-wrap: balance }
+.visa .vl { display: none }
+.visa i { display: block; height: 0; overflow: hidden }
+
+/* Main column */
+main { padding: 11.5mm 7mm 0 5mm }
+main section + section { margin-top: 11mm }
+.prof { font-size: 7.9pt; line-height: 1.65 }
+.nb { white-space: nowrap }
+
+/* Timeline: a dot per company, an arrow per earlier role, the line stops between jobs */
+.tl > .co { position: relative; padding: 0 0 8.3mm 4mm }
+.tl > .co::before { content: ""; position: absolute; left: .8mm; top: 1.6mm; bottom: 8.3mm; width: .5mm; background: var(--light) }
+.tl > .co::after { content: ""; position: absolute; left: 0; top: 1mm; width: 2.1mm; height: 2.1mm; border-radius: 50%; background: var(--bright) }
+.tl > .co:last-child { padding-bottom: 0 }
+.tl > .co:last-child::before { bottom: 0 }
+.co h3 { font-size: 11.5pt; margin-bottom: 1.5mm }
+.card { position: relative; margin-bottom: 4.4mm }
+.card:last-child, .card:last-child li:last-child { margin-bottom: 0 }
+.card + .card::before { content: ""; position: absolute; left: -4.3mm; top: .1mm; width: 2.7mm; height: 3.3mm; z-index: 1; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2300a1e0' d='M12 1.5 23 10v4.6L12 6.2 1 14.6V10zM12 12.2 23 19.6V22L12 14.6 1 22v-2.4z'/%3E%3C/svg%3E") center/2.7mm 2.7mm no-repeat }
+.hd { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm }
+.hd h4 { font-size: 8.5pt }
+.d { padding: 0 1.8mm; background: var(--pale); color: var(--dark); font-size: .95em; font-weight: 500; white-space: nowrap }
+.cur .d { background: var(--dark); color: #fff }
+.card ul { margin-top: 1.9mm }
+.card li { margin-bottom: 1.4mm; font-style: italic; color: #333; line-height: 1.42; letter-spacing: -.012em; text-wrap: pretty }
+.card li b, .break b { color: var(--dark) }
+
+/* Career transition: light blue title, white text box running to the page edge */
+.break { display: grid; grid-template-columns: 31mm 1fr; margin: 0 -7mm 8.3mm 0 }
+.break h3 { display: flex; align-items: center; padding: .6mm 2.4mm 0 2.87mm; background: var(--light); color: var(--dark); line-height: 1.15 }
+.break p { padding: 2.4mm 4mm 2.4mm 3mm; border: solid var(--light); border-width: .45mm 0; letter-spacing: -.008em }

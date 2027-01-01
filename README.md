@@ -9,27 +9,29 @@ Personal resume website, hosted with GitHub Pages.
 | Path | Purpose |
 | --- | --- |
 | `index.html` | The whole site: one self-contained page (HTML, CSS and a little JavaScript). |
-| `resume.pdf` | A4 version (2 pages), served by the **Download** button on the site. |
+| `resume.pdf` | A4 version (1 page), served by the **Download** button on the site. |
 | `badges/` | Certification badges (scrolling strip). |
 | `favicon.*`, `apple-touch-icon.png` | Site icons. |
-| `tools/make_pdf.py` | Regenerates `resume.pdf` from `index.html`. |
+| `tools/make_pdf.py` | Builds `resume.pdf` from the content of `index.html`. |
+| `tools/pdf.css` | Layout of the PDF only (not used by the website). |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are. |
 
 ## Design
 
 - Fonts: Bebas Neue (headings) and Open Sans (body), loaded from Google Fonts.
-- Palette: Salesforce blue, white background.
-- The PDF is produced from the same page using its `@media print` styles, so the web page and the PDF stay in sync.
+- Palette: Salesforce blue, white background. The Claude certification uses the orange of its badge (`#d87756`).
+- The PDF has its own one-page layout (`tools/pdf.css`) but takes all its text from `index.html`, so the web page and the PDF always say the same thing.
+- Dates use three-letter months (e.g. `Sep 2024 - Jul 2025`).
 
 ## Updating the resume
 
-1. Edit `index.html` (content and style live in the same file).
+1. Edit `index.html` (content and style live in the same file). To change only how the PDF looks, edit `tools/pdf.css`.
 2. If anything visible changed, regenerate the PDF:
    ```bash
    pip install playwright && playwright install chromium
    python3 tools/make_pdf.py
    ```
-   Check that it is still 2 pages.
+   The script stops with a message if the content no longer fits on one page.
 3. Commit and push to `main`. GitHub Pages redeploys in about a minute.
 4. Hard-refresh the site (Cmd+Shift+R) to bypass the browser cache.
 
